@@ -1,0 +1,16 @@
+base_dir: "/work/10140/thribhuvanrapolu5/ls6/WORK/dechoi"
+
+dataset:
+  bps_dir: "${base_dir}/datasets/omomo_fps15/processed_object_bps_train"
+  obj_pose_dir: "${base_dir}/datasets/omomo_fps15/processed_object_poses_train"
+  human_pose_dir: "${base_dir}/datasets/omomo_fps15/processed_human_poses_train"
+  text_dir: "${base_dir}/datasets/omomo_fps15/processed_texts_train"
+  mean_path: "${base_dir}/datasets/omomo_fps15/mean.npy"
+  std_path: "${base_dir}/datasets/omomo_fps15/std.npy"
+
+training:
+  batch_size: 128 # Increased from 32 for A100. If you get Out of Memory (OOM) errors, reduce to 64.
+  num_workers: 8  # Increased num_workers from 4 to feed the GPU faster
+  learning_rate: 0.0001
+  epochs: 100
+  save_dir: "${base_dir}/checkpoints"

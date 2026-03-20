@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+datasets/
+datasets/3d_future
+datasets/3d_future_bps_tensors
+datasets/omomo_fps15
+datasets/replica
+
+
+# Virtual environments
+.venv
+venv/
+
+checkpoints/
+
+train.sbatch
+
+script_output/
